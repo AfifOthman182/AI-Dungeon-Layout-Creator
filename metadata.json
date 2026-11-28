@@ -1,0 +1,6 @@
+{
+  "name": "Gridline",
+  "description": "Document-focused 640x360 pixel game layout generator with intersecting outline shapes, zone item manifests, and a token-efficient AI feature map and patch engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
